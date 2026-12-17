@@ -1,0 +1,8 @@
+Add your legally licensed or royalty-free Bollywood-style romantic instrumental MP3 in this folder and name it exactly:
+
+wedding-instrumental.mp3
+
+Final path:
+public/music/wedding-instrumental.mp3
+
+The site starts playback when a guest taps “Open Your Invitation”. The floating music button pauses/resumes playback. An MP3 is not bundled because no licensed audio track was supplied.
